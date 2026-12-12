@@ -569,10 +569,11 @@ h2.section-title2 {
 .home-right-part {
     flex: 1 0 0;
     height: 100%;
-    background-image: url(images/me-drawing.jpg);
+    background-image: url(images/home.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
+    padding-top: 500px;
 }
 
 .site-des {
