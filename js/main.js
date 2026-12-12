@@ -258,7 +258,7 @@
             next();
         });
     }
-
+//function to load portfolio html page on index page
     function portfolioItemContentLoadOnClick() {
         $('.ajax-portfolio').on('click', function (e) {
             e.preventDefault();
